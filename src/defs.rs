@@ -107,3 +107,10 @@ pub const EAGAIN: c_int = 6;
 #[cfg(target_os = "emscripten")]
 ///EWOULDBLOCK
 pub const EWOULDBLOCK: c_int = EAGAIN;
+
+#[cfg(target_os = "hurd")]
+///EAGAIN
+pub const EAGAIN: c_int = 0x40000023;
+#[cfg(target_os = "hurd")]
+///EWOULDBLOCK
+pub const EWOULDBLOCK: c_int = EAGAIN;
