@@ -37,3 +37,18 @@
    ...
    fun:*rust_begin_short_backtrace*
 }
+{
+   rust_rt_again2
+   Memcheck:Leak
+   match-leak-kinds: possible
+   fun:malloc
+   fun:alloc
+   ...
+   fun:*new_current*
+   fun:*thread*current*init_current**
+   ...
+   fun:*__rust_std_internal_init_fn*
+   ...
+   fun:*test_main_inner*
+   ...
+}
